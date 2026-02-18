@@ -1,0 +1,15 @@
+create table if not exists training_kit_config_response(
+training_kit_config_id Integer not null,
+training_kit_config_owner varchar(255) null,
+active_account char null,
+training_kit_config_type_id Integer null,
+training_kit_config_type varchar(255) null,
+training_kit_config_status varchar(255) null,
+training_kit_config_description Integer null,
+authorizer_count Integer null,
+auth_country varchar(255) null,
+auth_region_code Integer null,
+exceptions varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint training_kit_config_response_pk primary key(training_kit_config_id));
